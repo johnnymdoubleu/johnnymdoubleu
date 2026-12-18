@@ -8,10 +8,10 @@
 -->
 <h3 align="left">Languages and Tools:</h3>
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=r,py,latex,stan,pytorch,jax,astro,tailwind,ts,js,npm,html,css,selenium,regex&theme=dark)
+![My Skills](https://skill-icons.astrago.de/api/icons?i=r,py,latex,stan,pytorch,jax,astro,tailwind,ts,js,npm,html,css,selenium,regex&theme=dark)
 <h3 align="left">My Environments:</h3>
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=windows,ubuntu,vscode,atom&theme=dark)
+![My Skills](https://skill-icons.astrago.de/api/icons?i=windows,ubuntu,vscode,atom&theme=dark)
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/johnnymwlee" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="johnnymwlee" height="30" width="40" /></a>
